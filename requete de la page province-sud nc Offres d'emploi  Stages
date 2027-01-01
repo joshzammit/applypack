@@ -1,0 +1,101 @@
+
+ToutHTMLCSSJSXHRPolicesImagesMédiasWSAutre
+Aucune limitation de la bande passante
+50 requêtes
+1,74 Mo / 1,60 Mo transférés
+Terminé en : 3,52 s
+DOMContentLoaded: 2,18 s
+load: 2,63 s
+
+Bloquer
+Renvoyer
+	
+GET
+	
+scheme
+	https
+host
+	www.province-sud.nc
+filename
+	/recherche
+categorieGenerale
+	Offres d'emploi / Stages
+Adresse
+	61.5.222.94:443
+État
+200
+OK
+VersionHTTP/1.1
+Transfert134,16 Ko (taille 132,94 Ko)
+Priorité de la requêteHighest
+Résolution DNSSystème
+
+    	
+    Access-Control-Allow-Origin
+    	*
+    Cache-Control
+    	must-revalidate, no-cache, private
+    Connection
+    	Keep-Alive
+    Content-language
+    	fr
+    Content-Type
+    	text/html; charset=UTF-8
+    Date
+    	Thu, 31 Dec 2026 22:04:44 GMT
+    Expires
+    	Sun, 19 Nov 1978 05:00:00 GMT
+    Keep-Alive
+    	timeout=5, max=1000
+    Link
+    	</sites/default/files/css/css_jwGEPszum7cYlMeh7K2_b7C8JBa5J_SEItaC_NWvWCA.css>; rel=preload; as=style, </sites/default/files/css/css_89ZLmwDPbnMAWdbqykA-goVr4oJY4OnuPHPsOlZj7c8.css>; rel=preload; as=style, </sites/default/files/js/js_Qg1mVuf8LqS-eHtgIeoPoCM82QTa775HagrqR7BfZYs.js>; rel=preload; as=script, </modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=9.5.10>; rel=preload; as=script, </sites/default/files/js/js_o70U9CGijkhZ8VRrIcsaRCOSFAyTdtyFKii1AB-A7_c.js>; rel=preload; as=script
+    Server
+    	Apache/2.4.72 (Debian)
+    Strict-Transport-Security
+    	max-age=31536000; includeSubDomains; preload
+    Transfer-Encoding
+    	chunked
+    Vary
+    	Accept-Encoding
+    X-Content-Encoding-Over-Network
+    	gzip
+    X-Content-Type-Options
+    	nosniff
+    X-Drupal-Dynamic-Cache
+    	UNCACHEABLE
+    X-Frame-Options
+    	ALLOW-FROM https://www.tazar.nc
+    X-Generator
+    	Drupal 9 (https://www.drupal.org)
+    X-UA-Compatible
+    	IE=edge
+    X-XSS-Protection
+    	0
+    	
+    Accept
+    	text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+    Accept-Encoding
+    	gzip, deflate, br, zstd
+    Accept-Language
+    	fr,fr-FR;q=0.9,en-US;q=0.8,en;q=0.7
+    Connection
+    	keep-alive
+    Cookie
+    	OAuth_Token_Request_State=89bafe18-9cc6-4e50-8aff-cf97491e4e3d; _pk_id.1.584c=3995e2732e66ba89.1798630363.; _pk_ref.1.584c=%5B%22%22%2C%22%22%2C1798754190%2C%22https%3A%2F%2Fwww.google.com%2F%22%5D; _pk_ses.1.584c=1; SSESS6800c68f2c386ee4763bca7e83db1746=zLd36Ks0HxV2sJFeLhtPwWt6JX-AZ3CFhZydbp3lfYS%2Cemq7
+    Host
+    	www.province-sud.nc
+    Priority
+    	u=0, i
+    Sec-Fetch-Dest
+    	document
+    Sec-Fetch-Mode
+    	navigate
+    Sec-Fetch-Site
+    	none
+    Sec-Fetch-User
+    	?1
+    Upgrade-Insecure-Requests
+    	1
+    User-Agent
+    	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+

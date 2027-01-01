@@ -1,0 +1,32 @@
+# pnpm's settings for this project (it reads neither `overrides` nor
+# `allowScripts` from package.json).
+
+# Transitive fixes the parent package has not released yet, both under prisma 6:
+# GHSA-ggr8-5vv4-36mx and GHSA-7589-6fvf-x4pw. Drop each once prisma ships it.
+overrides:
+  deepmerge-ts: ^8.0.2
+  effect: 3.22.5
+
+# Every `pnpm install` runs the project's own postinstall, which writes the
+# Prisma client. pnpm's shortcut for a repeated install skips it when only
+# prisma/schema.prisma changed, and the next `pnpm start` would not compile.
+optimisticRepeatInstall: false
+
+# Which dependencies may run their install scripts. The built-in database and
+# the Prisma client come from such scripts; one that is not named here fails
+# the install until it is reviewed (src/install-scripts.test.ts).
+strictDepBuilds: true
+allowBuilds:
+  '@embedded-postgres/darwin-arm64': true
+  '@embedded-postgres/darwin-x64': true
+  '@embedded-postgres/linux-arm': true
+  '@embedded-postgres/linux-arm64': true
+  '@embedded-postgres/linux-ia32': true
+  '@embedded-postgres/linux-ppc64': true
+  '@embedded-postgres/linux-x64': true
+  '@embedded-postgres/windows-x64': true
+  '@prisma/client': true
+  '@prisma/engines': true
+  esbuild: true
+  fsevents: false
+  prisma: true

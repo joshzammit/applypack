@@ -1,0 +1,107 @@
+
+ToutHTMLCSSJSXHRPolicesImagesMédiasWSAutre
+Aucune limitation de la bande passante
+66 requêtes
+1,51 Mo / 123,43 Ko transférés
+Terminé en : 7,53 s
+
+Bloquer
+Renvoyer
+	
+GET
+	
+scheme
+	https
+host
+	annonces.nc
+filename
+	/embauche/search
+query
+	technicien
+Adresse
+	68.183.236.225:443
+État
+200
+VersionHTTP/2
+Transfert27,07 Ko (taille 23,57 Ko)
+Politique de référentstrict-origin-when-cross-origin
+Priorité de la requêteHighest
+Résolution DNSSystème
+
+    	
+    cache-control
+    	no-cache, private
+    content-security-policy
+    	default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://epaync.nc https://accounts.annonces.nc https://payment.wamland.com; script-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://partner.googleadservices.com https://tpc.googlesyndication.com https://www.googletagservices.com https://*.adtrafficquality.google https://challenges.cloudflare.com https://maps.googleapis.com 'nonce-JMkPqS6…bot.io https://cdn1.assets.annonces.nc https://api.annonces.nc https://annonces-api-staging.sgp1.digitaloceanspaces.com; connect-src 'self' https://www.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://pagead2.googlesyndication.com https://*.g.doubleclick.net https://*.adtrafficquality.google https://maps.googleapis.com https://notify.bugsnag.com https://sessions.bugsnag.com https://notify.bugsnag.smartbear.com https://sessions.bugsnag.smartbear.com wss://annonces.nc
+    content-type
+    	application/json
+    date
+    	Thu, 31 Dec 2026 22:10:51 GMT
+    permissions-policy
+    	camera=(), microphone=(), geolocation=()
+    referrer-policy
+    	strict-origin-when-cross-origin
+    server
+    	nginx/1.24.0 (Ubuntu)
+    set-cookie
+    	XSRF-TOKEN=eyJpdiI6InJLM3gwWVM2U1dyTkMrbFlXakRaZnc9PSIsInZhbHVlIjoiZjlnak1hSldJSmlXTXp6VkpybDNRODVkaXRhTkRRVkxNbHE3emkvWEdPd2VSczhkQzA1bmVRWmFWR3M4S0x0R3VuT3NXUG0zSWhXVWlVN0M2YnlNRjFaZGRlazRtdzFpNEpCdElXZVN6V29STWl2ZHRYZ1VhejNqditLaGkrZ2kiLCJtYWMiOiJlYjU3YzdhZDUzNmQ1Njk1OWE3OTgwODYyMTRhNWNmMGE4MjQ4ZmFhY2Y0MjhhZjBiNjdiMjdiNzUxMmM3OWM4IiwidGFnIjoiIn0%3D; expires=Sat, 02 Jan 2027 22:10:51 GMT; Max-Age=172800; path=/; secure; samesite=lax
+    set-cookie
+    	annoncesnc-session=eyJpdiI6IklFT3lwSkVubVhER0QwL292MWE4ZHc9PSIsInZhbHVlIjoiaXE4V1FRdHpLNnczOG1NdEhQZ2VxTUVFU3pQUG5iRFhjZGczZ0duSGVkcldEbVllTkZzUUtZVjhpZU1zL3JnQWpIUml5bm9pQis1dnM0V0x1OUhDVDBtcUh4OXVqUFpCODJCOGRWNitQUzE5ZVJNbHFYV0ZJVWloaDc1a2ZJK2giLCJtYWMiOiJjY2RhMDc0MTVjNTdkMGRiYTIyNjk2Mzg4MjRhYTUwODgxMzg0MDY2ZWU3NmFkMDQyYzA5NmFjMGQyZTE4YWQ0IiwidGFnIjoiIn0%3D; expires=Sat, 02 Jan 2027 22:10:51 GMT; Max-Age=172800; path=/; secure; httponly; samesite=lax
+    strict-transport-security
+    	max-age=31536000; includeSubDomains
+    vary
+    	X-Inertia
+    x-content-encoding-over-network
+    	gzip
+    x-content-type-options
+    	nosniff
+    x-content-type-options
+    	nosniff
+    X-Firefox-Spdy
+    	h2
+    x-frame-options
+    	DENY
+    x-frame-options
+    	SAMEORIGIN
+    x-inertia
+    	true
+    x-request-id
+    	aaa01b22-171d-4bb2-a550-1d1350c6292f
+    	
+    Accept
+    	text/html, application/xhtml+xml
+    Accept-Encoding
+    	gzip, deflate, br, zstd
+    Accept-Language
+    	fr,fr-FR;q=0.9,en-US;q=0.8,en;q=0.7
+    Connection
+    	keep-alive
+    Cookie
+    	XSRF-TOKEN=eyJpdiI6InRCY3FMejQzRFc3WnRndStRRVBsUWc9PSIsInZhbHVlIjoiNjRuK2xOWlZ2V01GcU5pQjBFbVlMR2x0VnRwbENzdmdhczJsYzR1OEZRbWw3Z3o3YWlldHhicTd2bnMrcnZZNWl1elp4dXFPK3NqU2M2NTVPbzZKN01oRWZKaDlFdDFtSytLSVZPVVlYNy9ZZCtuNUt5RVQraXpwdmJpVWpjS2MiLCJtYWMiOiIzNzhhNDBmM2FiZDU0ODZjMDE4ZmQzYWU0Yjk0NTliZTExNzEzNTk4ZmU0M2ZhMzU3ZDdhZTIzNzIxOGVkOWE0IiwidGFnIjoiIn0%3D; annoncesnc-session=eyJpdiI6InpiZENDOWV6QmpoM2RPd1NTUytsMHc9PSIsInZhbHVlIjoiUWc1bDF2bEJlMVNmSGF6b1pSYWQzL2FqRkFGbk9Mb1NUN0JMT1dOdzkxU0NFQXJFNlhEWk4rR0dpeTF1bF…TUzODRXQzZjTXczL2xRTEhrTFFKZTl3OEp3UEkiLCJtYWMiOiJjYTNhYzdlMmJlZDQ1OTM2YTQ5MGNmZDg4ZDQ5MDRmNjkwNDI1ZWI2YTYzMWYwNGQyNzVkMjYzOGRlMzMwYzcwIiwidGFnIjoiIn0%3D; tarteaucitron=!wamland_adsense=true!wamland_analytics=true!wamland_maps=true; _ga_198MTRQ0PZ=GS2.1.s1798754914$o1$g0$t1798754920$j54$l0$h0; _ga=GA1.1.1474133014.1798754914; _ga_KTS940YN5V=GS2.1.s1798754914$o1$g0$t1798754920$j54$l0$h0; _ga_WGPZGTM4J6=GS2.1.s1798754922$o1$g1$t1798754975$j7$l0$h0; _ga_0W36LKFRB2=GS2.1.s1798754922$o1$g1$t1798755045$j60$l0$h0
+    Host
+    	annonces.nc
+    Priority
+    	u=0
+    Referer
+    	https://annonces.nc/embauche
+    Sec-Fetch-Dest
+    	empty
+    Sec-Fetch-Mode
+    	cors
+    Sec-Fetch-Site
+    	same-origin
+    TE
+    	trailers
+    User-Agent
+    	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+    X-Inertia
+    	true
+    X-Inertia-Except-Once-Props
+    	boostedPosts
+    X-Inertia-Version
+    	0ebaf53b8903f92694860864b8fd1d22
+    X-Requested-With
+    	XMLHttpRequest
+    X-XSRF-TOKEN
+    	eyJpdiI6InRCY3FMejQzRFc3WnRndStRRVBsUWc9PSIsInZhbHVlIjoiNjRuK2xOWlZ2V01GcU5pQjBFbVlMR2x0VnRwbENzdmdhczJsYzR1OEZRbWw3Z3o3YWlldHhicTd2bnMrcnZZNWl1elp4dXFPK3NqU2M2NTVPbzZKN01oRWZKaDlFdDFtSytLSVZPVVlYNy9ZZCtuNUt5RVQraXpwdmJpVWpjS2MiLCJtYWMiOiIzNzhhNDBmM2FiZDU0ODZjMDE4ZmQzYWU0Yjk0NTliZTExNzEzNTk4ZmU0M2ZhMzU3ZDdhZTIzNzIxOGVkOWE0IiwidGFnIjoiIn0=
+

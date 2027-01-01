@@ -1,0 +1,104 @@
+
+ToutHTMLCSSJSXHRPolicesImagesMédiasWSAutre
+Aucune limitation de la bande passante
+54 requêtes
+2,17 Mo / 48,19 Ko transférés
+Terminé en : 1,77 s
+DOMContentLoaded: 667 ms
+load: 745 ms
+
+Bloquer
+Renvoyer
+	
+GET
+	
+scheme
+	https
+host
+	www.job.nc
+filename
+	/offres
+Adresse
+	3.106.120.77:443
+État
+200
+OK
+VersionHTTP/1.1
+Transfert47,31 Ko (taille 46,64 Ko)
+Politique de référentstrict-origin-when-cross-origin
+Priorité de la requêteHighest
+Résolution DNSSystème
+
+    	
+    Cache-Control
+    	public, max-age=3600
+    Connection
+    	keep-alive
+    Content-Language
+    	fr
+    Content-Type
+    	text/html; charset=utf-8
+    Date
+    	Thu, 31 Dec 2026 21:59:38 GMT
+    Etag
+    	W/"1798753302-0"
+    Expires
+    	Sun, 19 Nov 1978 05:00:00 GMT
+    Last-Modified
+    	Thu, 31 Dec 2026 21:41:42 GMT
+    Link
+    	<https://www.job.nc/offres>; rel="canonical",<https://www.job.nc/offres>; rel="shortlink"
+    Server
+    	nginx/1.14.0 (Ubuntu)
+    Transfer-Encoding
+    	chunked
+    Vary
+    	Cookie
+    X-Content-Encoding-Over-Network
+    	gzip
+    X-Content-Type-Options
+    	nosniff
+    X-Drupal-Cache
+    	HIT
+    X-Frame-Options
+    	SAMEORIGIN
+    X-Frame-Options
+    	DENY
+    X-Generator
+    	Drupal 7 (https://www.drupal.org)
+    X-XSS-Protection
+    	1; mode=block
+    	
+    Accept
+    	text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+    Accept-Encoding
+    	gzip, deflate, br, zstd
+    Accept-Language
+    	fr,fr-FR;q=0.9,en-US;q=0.8,en;q=0.7
+    Connection
+    	keep-alive
+    Cookie
+    	has_js=1; tarteaucitron=!gajs=true; __utma=200736437.1982010702.1798754155.1798754155.1798754155.1; __utmb=200736437.1.10.1798754155; __utmc=200736437; __utmz=200736437.1798754155.1.1.utmcsr=(direct)|utmccn=(direct)|utmcmd=(none); __utmt=1
+    Host
+    	www.job.nc
+    If-Modified-Since
+    	Thu, 31 Dec 2026 21:41:42 GMT
+    If-None-Match
+    	W/"1798753302-0"
+    Priority
+    	u=0, i
+    Referer
+    	https://www.job.nc/
+    Sec-Fetch-Dest
+    	document
+    Sec-Fetch-Mode
+    	navigate
+    Sec-Fetch-Site
+    	same-origin
+    Sec-Fetch-User
+    	?1
+    Upgrade-Insecure-Requests
+    	1
+    User-Agent
+    	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+

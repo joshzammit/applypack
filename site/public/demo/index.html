@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ApplyPack: watch the resume score move</title>
+<meta name="description" content="The exact resume-scoring module from ApplyPack, running in your browser on a real comparison. Edit the resume and watch the deterministic score recompute, with no AI calls.">
+<meta name="theme-color" content="#f7f8fa">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<link rel="canonical" href="https://applypack.dev/demo/">
+<link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="demo.mjs">
+<link rel="modulepreload" href="target.mjs">
+<link rel="modulepreload" href="score.mjs">
+<link rel="modulepreload" href="kept-words.mjs">
+<link rel="modulepreload" href="evidence.mjs">
+<link rel="stylesheet" href="../style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Watch the resume score move">
+<meta property="og:description" content="ApplyPack's own scoring module in your browser: the AI marked the facts once, code computes the number as you type.">
+<meta property="og:url" content="https://applypack.dev/demo/">
+<meta property="og:image" content="https://applypack.dev/img/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="ApplyPack: stop losing interviews to a missing keyword">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Primary">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">AP</span><span class="word">ApplyPack</span></a>
+    <div class="links">
+      <a href="../#what">What it does</a>
+      <a href="../employers/">Employers</a>
+      <a class="open key" href="../#open">Open source</a>
+      <a href="../#install">Install</a>
+    </div>
+    <a class="btn small gh-btn" href="https://github.com/applypack/applypack" aria-label="GitHub"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+  </nav>
+</header>
+
+<main id="main" class="wrap wide demo-page">
+  <h1>The score, live</h1>
+  <p class="lead">This is the exact scoring module from the app, on a synthetic posting and a synthetic resume. The AI marked the facts once; everything below recomputes in pure code as you type. A simplified illustration: the dashboard's Tailor resume view adds the suggestions, the keyword table and the editor around the same score.</p>
+
+  <div class="demo">
+    <div class="demo-frame">
+      <div class="scorebox">
+        <span id="score-value" aria-live="polite">—</span>
+        <span class="track" aria-hidden="true"><span id="score-bar"></span></span>
+        <div class="meta">
+          <span id="score-detail"></span>
+          <span id="score-delta"></span>
+          <button id="reset" type="button" hidden>Reset the resume</button>
+          <span id="score-parts"></span>
+        </div>
+      </div>
+      <div id="chips"></div>
+      <div class="panes">
+        <div class="pane">
+          <div class="pane-title">Job posting <span class="hint">green: already in the resume · red: a must-have it lacks · grey: a nice-to-have or a passing mention · a dashed underline means nothing in the resume backs the word</span></div>
+          <div class="pane-body"><div id="jd" class="layer"></div></div>
+        </div>
+        <div class="pane resume">
+          <div class="pane-title">Your resume, editable <span class="hint">the score and the posting react</span></div>
+          <div class="pane-body">
+            <pre id="backdrop" class="layer" aria-hidden="true"></pre>
+            <textarea id="editor" class="layer" spellcheck="false" autocapitalize="off" autocorrect="off" aria-label="Editable resume text"></textarea>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="demo-hint">Type <code>Redis</code> into the skills line: the number moves on the next keystroke. Type <code>hooks</code>, a must-have, and it moves further. Before you type <code>Terraform</code>, its dashed underline in the posting says nothing in the resume backs it. Typed, it counts all the same: the score reads the text, as an ATS filter does. A word only in a list counts a little less than one in a sentence about the work. Title, summary and latest role keep the AI's grade, so rewrite most of the resume and the page stops showing a number.</p>
+  </div>
+
+  <div class="after-demo">
+    <p>This runs on your machine too, against real postings and your own resume.</p>
+    <a class="btn primary" href="../#install">Install in four commands</a>
+    <a class="btn" href="../">What else it does</a>
+  </div>
+
+  <p class="fine">What is AI and what is not: one AI call marked each keyword as present, missing or ask-the-user against the original resume, and graded the alignment. Everything since, coverage, the primary-stack cap and the number, is <a href="https://github.com/applypack/applypack/blob/main/src/web/public/score.mjs">score.mjs</a>, the same file the dashboard ships; a parity test keeps this page's copy byte-identical. The alignment is not re-read as you type, so once most of the original text is gone the page shows no number.</p>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true">AP</span>ApplyPack</a>
+    <div class="links">
+      <a href="https://github.com/applypack/applypack">GitHub</a>
+      <a href="https://github.com/applypack/applypack/releases">Releases</a>
+      <a href="https://github.com/applypack/applypack/blob/main/CONTRIBUTING.md">Contributing</a>
+    </div>
+    <p class="tail">MIT licensed. Runs locally; your data stays in your Postgres.</p>
+  </div>
+</footer>
+
+<script type="module" src="demo.mjs"></script>
+</body>
+</html>

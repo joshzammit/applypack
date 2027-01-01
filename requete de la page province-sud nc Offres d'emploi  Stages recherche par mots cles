@@ -1,0 +1,102 @@
+
+ToutHTMLCSSJSXHRPolicesImagesMédiasWSAutre
+Aucune limitation de la bande passante
+49 requêtes
+983,40 Ko / 1,56 Mo transférés
+Terminé en : 4,40 s
+
+Bloquer
+Renvoyer
+	
+GET
+	
+scheme
+	https
+host
+	www.province-sud.nc
+filename
+	/recherche
+q
+	technicien
+Adresse
+	61.5.222.94:443
+État
+200
+OK
+VersionHTTP/1.1
+Transfert99,70 Ko (taille 98,47 Ko)
+Politique de référentstrict-origin-when-cross-origin
+Priorité de la requêteHighest
+Résolution DNSSystème
+
+    	
+    Access-Control-Allow-Origin
+    	*
+    Cache-Control
+    	must-revalidate, no-cache, private
+    Connection
+    	Keep-Alive
+    Content-language
+    	fr
+    Content-Type
+    	text/html; charset=UTF-8
+    Date
+    	Thu, 31 Dec 2026 22:06:52 GMT
+    Expires
+    	Sun, 19 Nov 1978 05:00:00 GMT
+    Keep-Alive
+    	timeout=5, max=1000
+    Link
+    	</sites/default/files/css/css_jwGEPszum7cYlMeh7K2_b7C8JBa5J_SEItaC_NWvWCA.css>; rel=preload; as=style, </sites/default/files/css/css_89ZLmwDPbnMAWdbqykA-goVr4oJY4OnuPHPsOlZj7c8.css>; rel=preload; as=style, </sites/default/files/js/js_Qg1mVuf8LqS-eHtgIeoPoCM82QTa775HagrqR7BfZYs.js>; rel=preload; as=script, </modules/contrib/eu_cookie_compliance/js/eu_cookie_compliance.min.js?v=9.5.10>; rel=preload; as=script, </sites/default/files/js/js_o70U9CGijkhZ8VRrIcsaRCOSFAyTdtyFKii1AB-A7_c.js>; rel=preload; as=script
+    Server
+    	Apache/2.4.72 (Debian)
+    Strict-Transport-Security
+    	max-age=31536000; includeSubDomains; preload
+    Transfer-Encoding
+    	chunked
+    Vary
+    	Accept-Encoding
+    X-Content-Encoding-Over-Network
+    	gzip
+    X-Content-Type-Options
+    	nosniff
+    X-Drupal-Dynamic-Cache
+    	UNCACHEABLE
+    X-Frame-Options
+    	ALLOW-FROM https://www.tazar.nc
+    X-Generator
+    	Drupal 9 (https://www.drupal.org)
+    X-UA-Compatible
+    	IE=edge
+    X-XSS-Protection
+    	0
+    	
+    Accept
+    	text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
+    Accept-Encoding
+    	gzip, deflate, br, zstd
+    Accept-Language
+    	fr,fr-FR;q=0.9,en-US;q=0.8,en;q=0.7
+    Connection
+    	keep-alive
+    Cookie
+    	OAuth_Token_Request_State=69b91d16-ac2a-4415-933c-7a0d69596652; _pk_id.1.584c=3995e2732e66ba89.1798630363.; _pk_ref.1.584c=%5B%22%22%2C%22%22%2C1798754190%2C%22https%3A%2F%2Fwww.google.com%2F%22%5D; _pk_ses.1.584c=1; SSESS6800c68f2c386ee4763bca7e83db1746=zLd36Ks0HxV2sJFeLhtPwWt6JX-AZ3CFhZydbp3lfYS%2Cemq7
+    Host
+    	www.province-sud.nc
+    Priority
+    	u=0, i
+    Referer
+    	https://www.province-sud.nc/recherche?categorieGenerale=Offres%20d%27emploi%20/%20Stages
+    Sec-Fetch-Dest
+    	document
+    Sec-Fetch-Mode
+    	navigate
+    Sec-Fetch-Site
+    	same-origin
+    Sec-Fetch-User
+    	?1
+    Upgrade-Insecure-Requests
+    	1
+    User-Agent
+    	Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0
+
